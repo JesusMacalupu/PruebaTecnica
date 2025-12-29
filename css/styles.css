@@ -1,0 +1,100 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; color: #000; background: #fff; line-height: 1.6; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.header { background: #23236D; color: #fff; padding: 20px 0; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+.logo { font-size: 24px; font-weight: bold; }
+.search-form { display: flex; }
+.search-form input { padding: 10px 12px; width: 300px; max-width: 100%; border: none; font-size: 16px; }
+.search-form button { background: #FF0000; color: #fff; border: none; padding: 10px 20px; cursor: pointer; }
+
+/* Breadcrumb */
+.breadcrumb { padding: 15px 0; font-size: 14px; border-bottom: 1px solid #eee; }
+.breadcrumb a { color: #003366; text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+/* Layout principal */
+.product-main { padding: 40px 0; }
+.product-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+@media (max-width: 900px) { 
+    .product-layout { grid-template-columns: 1fr; gap: 30px; } 
+}
+
+/* Galería */
+.gallery { text-align: center; }
+.main-img { max-width: 100%; height: auto; border: 1px solid #ddd; }
+.thumbs { display: flex; justify-content: center; gap: 12px; margin: 25px 0; flex-wrap: wrap; }
+.thumb { width: 120px; height: 120px; object-fit: cover; border: 3px solid transparent; cursor: pointer; transition: border 0.3s; }
+.thumb:hover, .thumb.active { border-color: #FF0000; }
+.note { font-size: 13px; color: #666; margin-top: 10px; }
+
+/* Información */
+.title { font-size: 28px; color: #23236D; margin-bottom: 25px; }
+@media (max-width: 768px) { .title { font-size: 24px; } }
+
+.price-box { background: #f9f9f9; border: 2px solid #003366; padding: 25px; text-align: center; margin-bottom: 35px; }
+.price-label { font-size: 18px; color: #003366; display: block; margin-bottom: 8px; }
+.price { font-size: 40px; font-weight: bold; color: #FF0000; display: block; margin: 15px 0; }
+.price-note { display: block; margin-bottom: 25px; color: #555; font-size: 16px; }
+.buy-btn { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 12px; 
+    background: #FF0000; 
+    color: #fff; 
+    padding: 14px 32px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    transition: background 0.3s; 
+}
+.buy-btn:hover { background: #cc0000; }
+
+.section { margin-bottom: 40px; }
+.section h2 { font-size: 22px; color: #23236D; border-bottom: 3px solid #003366; padding-bottom: 10px; margin-bottom: 20px; }
+
+/* Tabla especificaciones */
+.specs-table { width: 100%; border-collapse: collapse; }
+.specs-table th, .specs-table td { padding: 14px; border: 1px solid #ddd; text-align: left; }
+.specs-table th { background: #003366; color: #fff; font-weight: normal; }
+
+/* Responsive tabla → lista en móvil */
+@media (max-width: 768px) {
+    .specs-table, .specs-table thead, .specs-table tbody, .specs-table th, .specs-table td, .specs-table tr { display: block; }
+    .specs-table th { display: none; }
+    .specs-table tr { margin-bottom: 20px; border: 1px solid #ddd; }
+    .specs-table td { border: none; border-bottom: 1px solid #eee; position: relative; padding-left: 50%; text-align: right; }
+    .specs-table td:before { 
+        content: attr(data-label); 
+        position: absolute; 
+        left: 15px; 
+        font-weight: bold; 
+        color: #003366; 
+        text-align: left; 
+        width: 45%; 
+    }
+    .specs-table td:last-child { border-bottom: none; }
+}
+
+/* Botón descarga único */
+.download-section { text-align: center; }
+.download-btn { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 14px; 
+    background: #003366; 
+    color: white; 
+    padding: 16px 36px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    text-decoration: none; 
+    border-radius: 8px; 
+    transition: background 0.3s; 
+}
+.download-btn:hover { background: #002244; }
+
+/* Footer */
+.footer { background: #23236D; color: #fff; text-align: center; padding: 25px 0; margin-top: 60px; font-size: 14px; }
